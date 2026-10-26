@@ -1,0 +1,49 @@
+**English** · [Italiano](Risoluzione-problemi)
+
+# Troubleshooting
+
+## "MSVCR120.dll" or "MSVCP120.dll" is missing
+
+Install the [Microsoft Visual C++ 2013 Redistributable **(x86)**](https://www.microsoft.com/download/details.aspx?id=40784),
+also on 64-bit Windows, then start BUSMASTER-NG again.
+
+## A message says a driver could not be loaded
+
+BUSMASTER-NG tells you which driver file and why, for example:
+- *the file ... is missing in the folder ...*: the BUSMASTER-NG folder is incomplete. Extract the zip again;
+- *Windows cannot load it (error ...)*: usually the driver of the interface vendor is not installed, or it is a
+  different version;
+- *the file loads, but the driver could not be started*: the vendor driver is missing, or the interface is not
+  connected.
+
+Then BUSMASTER-NG switches to the *Simulation* driver, so you can keep working. Install the vendor driver and choose
+the interface again in *CAN → Driver Selection*.
+
+If even the *Simulation* driver cannot be started, the installation is damaged: extract the zip again.
+
+## Messages are shown without names or signals
+
+No database is associated, or the message ids are not in it. Load the DBC (*CAN → Load DBC*) or associate the `.dbf`,
+and switch on *Message Window → Interpret*.
+
+## Signal values look wrong
+
+- Was the `.dbf` converted with BUSMASTER 3.2.2? Load the DBC again with *Load DBC* (see
+  [Databases and DBC](Databases-and-DBC)).
+- Float signals and multiplexed signals have known limits, also explained there.
+
+## Windows or text look too small, too large or blurry
+
+BUSMASTER-NG adapts to the display scale of Windows (125%, 150%, 200%). If you change the scale while it is running,
+restart it. Please report windows that still look wrong, with the scale you use and a screenshot.
+
+## The program hangs or crashes
+
+Please [open an issue](https://github.com/teoCLMR/busmaster-ng/issues/new/choose) with:
+- the version (*Help → About*) and your Windows version and display scale;
+- the interface and driver you use;
+- what you did, step by step;
+- for a crash: the *Application Error* event in the Windows Event Viewer and, if there is one, the dump file in the
+  `DumpFiles` folder next to `BUSMASTER.exe`.
+
+Do not attach files with confidential data (customer databases, logs, configurations).

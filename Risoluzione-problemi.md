@@ -1,0 +1,49 @@
+[English](Troubleshooting) · **Italiano**
+
+# Risoluzione problemi
+
+## Manca "MSVCR120.dll" o "MSVCP120.dll"
+
+Installa il [Microsoft Visual C++ 2013 Redistributable **(x86)**](https://www.microsoft.com/download/details.aspx?id=40784),
+anche su Windows a 64 bit, poi riavvia BUSMASTER-NG.
+
+## Un messaggio dice che un driver non si è caricato
+
+BUSMASTER-NG dice quale file del driver e perché, per esempio:
+- *the file ... is missing in the folder ...*: la cartella di BUSMASTER-NG è incompleta. Estrai di nuovo lo zip;
+- *Windows cannot load it (error ...)*: di solito il driver del produttore dell'interfaccia non è installato, o è di
+  un'altra versione;
+- *the file loads, but the driver could not be started*: manca il driver del produttore, o l'interfaccia non è
+  collegata.
+
+Poi BUSMASTER-NG passa al driver *Simulation*, così puoi continuare a lavorare. Installa il driver del produttore e
+scegli di nuovo l'interfaccia in *CAN → Driver Selection*.
+
+Se non parte nemmeno il driver *Simulation*, l'installazione è danneggiata: estrai di nuovo lo zip.
+
+## I messaggi si vedono senza nomi né segnali
+
+Non c'è un database associato, oppure gli id dei messaggi non ci sono. Carica il DBC (*CAN → Load DBC*) o associa il
+`.dbf`, e attiva *Message Window → Interpret*.
+
+## I valori dei segnali sembrano sbagliati
+
+- Il `.dbf` è stato convertito con BUSMASTER 3.2.2? Ricarica il DBC con *Load DBC* (vedi
+  [Database e DBC](Database-e-DBC)).
+- Segnali float e multiplexati hanno limiti noti, spiegati nella stessa pagina.
+
+## Finestre o testi troppo piccoli, troppo grandi o sfocati
+
+BUSMASTER-NG si adatta alla scala dello schermo di Windows (125%, 150%, 200%). Se cambi la scala mentre è aperto,
+riavvialo. Segnalaci le finestre che si vedono ancora male, con la scala che usi e uno screenshot.
+
+## Il programma si blocca o si chiude
+
+[Apri una issue](https://github.com/teoCLMR/busmaster-ng/issues/new/choose) con:
+- la versione (*Help → About*), la versione di Windows e la scala dello schermo;
+- l'interfaccia e il driver che usi;
+- cosa hai fatto, passo per passo;
+- in caso di chiusura improvvisa: l'evento *Application Error* nel Visualizzatore eventi di Windows e, se c'è, il file
+  di dump nella cartella `DumpFiles` accanto a `BUSMASTER.exe`.
+
+Non allegare file con dati riservati (database, log o configurazioni di clienti).
