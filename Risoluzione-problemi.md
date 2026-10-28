@@ -21,6 +21,11 @@ scegli di nuovo l'interfaccia in *CAN → Driver Selection*.
 
 Se non parte nemmeno il driver *Simulation*, l'installazione è danneggiata: estrai di nuovo lo zip.
 
+## Un nodo non si compila
+
+La finestra di output dice cosa manca prima di chiamare il compilatore (MinGW, o file della cartella di
+BUSMASTER-NG). Vedi [Simulazione dei nodi](Simulazione-dei-nodi).
+
 ## I messaggi si vedono senza nomi né segnali
 
 Non c'è un database associato, oppure gli id dei messaggi non ci sono. Carica il DBC (*CAN → Load DBC*) o associa il

@@ -21,6 +21,11 @@ the interface again in *CAN → Driver Selection*.
 
 If even the *Simulation* driver cannot be started, the installation is damaged: extract the zip again.
 
+## A node does not build
+
+The output window says what is missing before the compiler runs (MinGW, or files of the BUSMASTER-NG folder).
+See [Node simulation](Node-simulation).
+
 ## Messages are shown without names or signals
 
 No database is associated, or the message ids are not in it. Load the DBC (*CAN → Load DBC*) or associate the `.dbf`,

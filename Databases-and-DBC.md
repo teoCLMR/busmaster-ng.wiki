@@ -49,6 +49,13 @@ More than one database can be associated at the same time.
 
 *Tools → Editors → CAN DBF Editor*: create, open and change `.dbf` files (messages, signals, value descriptions).
 
+- Factor and offset are kept with all their digits (also factors such as 0.0000001).
+- *Signal Details* shows the **physical range** (raw value × factor + offset) next to the raw minimum and maximum;
+  you can type it with decimals and the raw values follow, rounded to the step of the factor.
+- The line below the fields shows where the signal lies in the message: LSB, MSB and the start bit it has in a DBC
+  file. For **Motorola** signals *Byte Index* and *Start Bit* are the position of the **least significant bit**,
+  and the signal continues towards byte 0: a 16-bit signal in bytes 0 and 1 has Byte Index 1, Start Bit 0.
+
 ## Convert files
 
 *Tools → Format Converter* converts between formats, among them **DBC → DBF**, **DBF → DBC** (to go back to

@@ -36,4 +36,4 @@ technical notes in [docs/](https://github.com/teoCLMR/busmaster-ng/tree/master/d
 Open an [issue](https://github.com/teoCLMR/busmaster-ng/issues) (English or Italian). Please say which version you
 use (*Help → About*), your Windows version and display scale, and your interface.
 
-*This wiki describes BUSMASTER-NG 3.3.0.*
+*This wiki describes BUSMASTER-NG 3.4.0.*

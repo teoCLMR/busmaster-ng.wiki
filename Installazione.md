@@ -9,6 +9,7 @@
 | Windows 10 o 11, a 32 o 64 bit | Windows 7 SP1 dovrebbe funzionare ma non è ancora stato provato |
 | [Microsoft Visual C++ 2013 Redistributable **(x86)**](https://www.microsoft.com/download/details.aspx?id=40784) | Serve ai componenti ereditati da BUSMASTER (motore dei database, libreria XML, driver PEAK). Quasi tutti i PC lo hanno già. Installa la versione **x86** anche su Windows a 64 bit |
 | Il driver della tua interfaccia CAN / LIN | Dal produttore: PEAK, Vector, Kvaser, ETAS, IntrepidCS, IXXAT, ... Non serve per il driver *Simulation* |
+| Solo per la simulazione dei nodi: MinGW (GCC per Windows, **32 bit**) | Vedi [Simulazione dei nodi](Simulazione-dei-nodi) |
 
 I runtime C++ e MFC più recenti sono già dentro la cartella di BUSMASTER-NG.
 

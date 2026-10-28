@@ -17,7 +17,11 @@ file.
 - I **convertitori DBC ↔ DBF** danno risultati corretti su ogni PC (vedi sotto).
 - Visualizzazione nitida ad alta scala (125–200%); la Transmit window e altre finestre si possono ridimensionare.
 - Un driver dell'interfaccia mancante non blocca più il programma all'avvio: compare un messaggio chiaro.
-- Nuovo nome, splash e icona; *Help → About* mostra la versione 3.3.0.
+- La Message window e Signal Watch mostrano di nuovo le descrizioni dei valori dei segnali (perse da BUSMASTER 3.0).
+- L'editor dei database CAN conserva esattamente factor e offset e accetta un range fisico con i decimali.
+- La simulazione dei nodi funziona con un MinGW attuale ([Simulazione dei nodi](Simulazione-dei-nodi)).
+- Le finestre Apri e Salva ricordano l'ultima cartella di ogni tipo di file.
+- Nuovo nome, splash e icona; *Help → About* mostra la versione (3.4.0).
 - Windows XP non è più supportato.
 
 ## Usare entrambe le versioni

@@ -49,6 +49,13 @@ Si possono associare più database contemporaneamente.
 
 *Tools → Editors → CAN DBF Editor*: crea, apre e modifica file `.dbf` (messaggi, segnali, descrizioni dei valori).
 
+- Factor e offset sono conservati con tutte le cifre (anche factor come 0.0000001).
+- *Signal Details* mostra il **range fisico** (valore raw × factor + offset) accanto a minimo e massimo raw; puoi
+  scriverlo con i decimali e i valori raw si adeguano, arrotondati al passo del factor.
+- La riga sotto i campi mostra dove si trova il segnale nel messaggio: LSB, MSB e lo start bit che avrebbe in un
+  file DBC. Per i segnali **Motorola** *Byte Index* e *Start Bit* sono la posizione del **bit meno significativo**
+  e il segnale prosegue verso il byte 0: un segnale a 16 bit nei byte 0 e 1 ha Byte Index 1, Start Bit 0.
+
 ## Convertire file
 
 *Tools → Format Converter* converte tra formati, tra cui **DBC → DBF**, **DBF → DBC** (per tornare a CANdb++ o ad
