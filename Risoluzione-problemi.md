@@ -21,6 +21,15 @@ scegli di nuovo l'interfaccia in *CAN → Driver Selection*.
 
 Se non parte nemmeno il driver *Simulation*, l'installazione è danneggiata: estrai di nuovo lo zip.
 
+## "The simulation engine BusEmulation.exe could not be started"
+
+Il driver *Simulation* usa `BusEmulation.exe`, nella cartella di BUSMASTER-NG. BUSMASTER-NG lo registra da solo per
+il tuo utente di Windows; se non ci riesce, apri un prompt dei comandi nella cartella di BUSMASTER-NG ed esegui
+`BusEmulation.exe /RegServerPerUser`, poi riavvia BUSMASTER-NG. Se la cartella è su un disco di rete o bloccata da
+un programma di sicurezza, copiala prima in una cartella locale.
+
+Le versioni 3.3.0 e 3.4.0 non mostrano questo messaggio: si bloccano sullo splash. Aggiorna alla 3.4.1 o successive.
+
 ## Un nodo non si compila
 
 La finestra di output dice cosa manca prima di chiamare il compilatore (MinGW, o file della cartella di

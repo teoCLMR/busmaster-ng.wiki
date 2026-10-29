@@ -21,7 +21,7 @@ file.
 - L'editor dei database CAN conserva esattamente factor e offset e accetta un range fisico con i decimali.
 - La simulazione dei nodi funziona con un MinGW attuale ([Simulazione dei nodi](Simulazione-dei-nodi)).
 - Le finestre Apri e Salva ricordano l'ultima cartella di ogni tipo di file.
-- Nuovo nome, splash e icona; *Help → About* mostra la versione (3.4.0).
+- Nuovo nome, splash e icona; *Help → About* mostra la versione (3.4.1).
 - Windows XP non è più supportato.
 
 ## Usare entrambe le versioni

@@ -12,7 +12,8 @@ No. It is an independent community fork; ETAS and Bosch are the authors of the o
 Not yet: extract the zip and start `BUSMASTER.exe`. See [Installation](Installation).
 
 **Does it work on Windows 7?**
-It is built to run on Windows 7 SP1, but it has not been tested there yet. Reports are welcome.
+Yes, on Windows 7 SP1. Since 3.4.1 it starts on a clean Windows 7 PC and the *Simulation* driver works; the
+other functions and the interface drivers are not tested there yet. Reports are welcome.
 
 **Does it support CAN FD?**
 On the bus, yes, with interfaces that support it: frames up to 64 bytes are sent and received and shown as bytes.

@@ -21,6 +21,15 @@ the interface again in *CAN → Driver Selection*.
 
 If even the *Simulation* driver cannot be started, the installation is damaged: extract the zip again.
 
+## "The simulation engine BusEmulation.exe could not be started"
+
+The *Simulation* driver uses `BusEmulation.exe`, in the BUSMASTER-NG folder. BUSMASTER-NG registers it for your
+Windows user by itself; if that fails, open a command prompt in the BUSMASTER-NG folder and run
+`BusEmulation.exe /RegServerPerUser`, then start BUSMASTER-NG again. If the folder is on a network drive or
+blocked by a security program, copy it to a local folder first.
+
+Versions 3.3.0 and 3.4.0 do not show this message: they hang on the splash screen. Update to 3.4.1 or later.
+
 ## A node does not build
 
 The output window says what is missing before the compiler runs (MinGW, or files of the BUSMASTER-NG folder).
