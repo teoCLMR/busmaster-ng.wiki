@@ -4,6 +4,9 @@
 
 ## Manca "MSVCR120.dll" o "MSVCP120.dll"
 
+Dalla 3.4.2 BUSMASTER-NG lo controlla da solo all'avvio: il messaggio indica il *Visual C++ 2013 Redistributable* e
+propone di aprire la pagina di download. Le versioni precedenti mostrano solo l'errore di Windows sulla DLL mancante.
+
 Installa il [Microsoft Visual C++ 2013 Redistributable **(x86)**](https://www.microsoft.com/download/details.aspx?id=40784),
 anche su Windows a 64 bit, poi riavvia BUSMASTER-NG.
 

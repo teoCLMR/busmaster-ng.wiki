@@ -9,7 +9,8 @@ Sì. Come BUSMASTER è rilasciato con licenza GNU LGPL v3 o successiva, anche pe
 No. È un fork indipendente mantenuto dalla comunità; ETAS e Bosch sono gli autori del BUSMASTER originale.
 
 **C'è un programma di installazione?**
-Non ancora: estrai lo zip e avvia `BUSMASTER.exe`. Vedi [Installazione](Installazione).
+Sì, dalla 3.4.2: `BUSMASTER-NG_<versione>_setup.exe`, che aggiunge anche i runtime mancanti. Se preferisci non
+installare nulla, ogni release ha anche due zip portable (Windows 10 / 11 e Windows 7). Vedi [Installazione](Installazione).
 
 **Funziona su Windows 7?**
 Sì, su Windows 7 SP1. Dalla 3.4.1 parte su un PC Windows 7 pulito e il driver *Simulation* funziona; le altre

@@ -21,12 +21,13 @@ file.
 - L'editor dei database CAN conserva esattamente factor e offset e accetta un range fisico con i decimali.
 - La simulazione dei nodi funziona con un MinGW attuale ([Simulazione dei nodi](Simulazione-dei-nodi)).
 - Le finestre Apri e Salva ricordano l'ultima cartella di ogni tipo di file.
-- Nuovo nome, splash e icona; *Help → About* mostra la versione (3.4.1).
+- Nuovo nome, splash e icona; *Help → About* mostra la versione (3.4.2).
 - Windows XP non è più supportato.
 
 ## Usare entrambe le versioni
 
-BUSMASTER-NG non va installato e non sostituisce BUSMASTER 3.2.2: puoi tenerli tutti e due.
+BUSMASTER-NG non sostituisce BUSMASTER 3.2.2: puoi tenerli tutti e due. Il suo installer usa una cartella e una voce
+del menu Start proprie, e gli zip portable non richiedono nessuna installazione.
 
 ## Controlla i vecchi database
 

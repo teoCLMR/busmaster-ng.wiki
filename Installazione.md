@@ -7,21 +7,51 @@
 | Cosa | Note |
 |---|---|
 | Windows 10 o 11, a 32 o 64 bit | Anche Windows 7 SP1 (vedi sotto) |
-| [Microsoft Visual C++ 2013 Redistributable **(x86)**](https://www.microsoft.com/download/details.aspx?id=40784) | Serve ai componenti ereditati da BUSMASTER (motore dei database, libreria XML, driver PEAK). Quasi tutti i PC lo hanno già. Installa la versione **x86** anche su Windows a 64 bit |
+| [Microsoft Visual C++ 2013 Redistributable **(x86)**](https://www.microsoft.com/download/details.aspx?id=40784) | Serve ai componenti ereditati da BUSMASTER (motore dei database, libreria XML, driver PEAK). L'installer lo aggiunge; con uno zip portable quasi tutti i PC lo hanno già, e BUSMASTER-NG all'avvio ti avvisa se manca. Installa la versione **x86** anche su Windows a 64 bit |
 | Il driver della tua interfaccia CAN / LIN | Dal produttore: PEAK, Vector, Kvaser, ETAS, IntrepidCS, IXXAT, ... Non serve per il driver *Simulation* |
 | Solo per la simulazione dei nodi: MinGW (GCC per Windows, **32 bit**) | Vedi [Simulazione dei nodi](Simulazione-dei-nodi) |
 
 I runtime C++ e MFC più recenti sono già dentro la cartella di BUSMASTER-NG.
 
-## Installare
+## Quale file scaricare
 
-1. Scarica `BUSMASTER-NG_<versione>_win32.zip` dalla [pagina delle Release](https://github.com/teoCLMR/busmaster-ng/releases/latest).
+Dalla versione 3.4.2 la [pagina delle Release](https://github.com/teoCLMR/busmaster-ng/releases/latest) ha tre file,
+con lo stesso programma dentro:
+
+| File | Per |
+|---|---|
+| `BUSMASTER-NG_<versione>_setup.exe` | Installer, Windows 7 SP1, 10 e 11. La scelta più semplice |
+| `BUSMASTER-NG_<versione>_win32.zip` | Portable, senza installazione, Windows 10 e 11 |
+| `BUSMASTER-NG_<versione>_win32_win7.zip` | Portable, senza installazione, Windows 7 SP1 (aggiunge il runtime C universale che manca a Windows 7) |
+
+Le versioni fino alla 3.4.1 hanno un solo zip, che funziona da Windows 7 a 11.
+
+## Installare con l'installer
+
+1. Avvia `BUSMASTER-NG_<versione>_setup.exe` e scegli *Installa per tutti gli utenti* (diritti di amministratore)
+   o *Installa solo per me*.
+2. Se manca il runtime Visual C++ 2013, l'installer lo aggiunge. Si installa per tutto il PC, quindi Windows può
+   chiedere il permesso di amministratore. Su Windows 7 l'installer copia anche il runtime C universale.
+3. Avvia BUSMASTER-NG dal menu Start, dove trovi anche *Format Converter* e il read-me. L'icona sul desktop è
+   facoltativa.
+
+Per aggiornare avvia l'installer della nuova versione: sostituisce la vecchia nella stessa cartella.
+Per disinstallare usa *Impostazioni → App* (o *Pannello di controllo → Programmi*) oppure *Disinstalla BUSMASTER-NG*
+nel menu Start.
+
+## Usare uno zip portable
+
+1. Scarica lo zip per la tua versione di Windows.
 2. Estrailo in una cartella in cui puoi scrivere, per esempio `C:\Tools\BUSMASTER-NG`.
 3. Avvia `BUSMASTER.exe`. Puoi aggiungerlo alla barra delle applicazioni o creare un collegamento.
 
-Non c'è ancora un programma di installazione. Per aggiornare estrai la nuova versione in una nuova cartella (o sopra
-la vecchia). Le posizioni delle finestre e l'ultima configurazione sono salvate per versione: dopo un
-aggiornamento carica la tua configurazione una volta (*File → Load*). Per disinstallare cancella la cartella.
+Per aggiornare estrai la nuova versione in una nuova cartella (o sopra la vecchia). Per disinstallare cancella la
+cartella.
+
+## Dopo un aggiornamento
+
+Le posizioni delle finestre e l'ultima configurazione sono salvate per versione: dopo un aggiornamento carica la tua
+configurazione una volta (*File → Load*).
 
 BUSMASTER-NG si può usare accanto a un BUSMASTER 3.2.2 installato: non condividono la cartella del programma.
 
@@ -36,7 +66,8 @@ manca e perché, e passa al driver *Simulation* (vedi [Risoluzione problemi](Ris
 
 ## Windows 7
 
-Il pacchetto della release gira su Windows 7 SP1 (installa il Visual C++ 2013 Redistributable x86 come sopra).
+Su Windows 7 SP1 usa l'installer o lo zip `_win7` (fino alla 3.4.1: l'unico zip). Con lo zip installa il Visual
+C++ 2013 Redistributable x86 come sopra.
 BUSMASTER-NG **3.4.1** è stato provato su un PC Windows 7 pulito: parte, e il driver *Simulation* si connette e
 invia messaggi. Usa la 3.4.1 o successive: con il driver *Simulation*, la 3.3.0 e la 3.4.0 si bloccano sullo
 splash su un PC dove BUSMASTER non è mai stato installato.
