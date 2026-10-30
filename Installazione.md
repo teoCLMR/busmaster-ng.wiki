@@ -26,6 +26,25 @@ con lo stesso programma dentro:
 
 Le versioni fino alla 3.4.1 hanno un solo zip, che funziona da Windows 7 a 11.
 
+## Windows avvisa che il file non è sicuro
+
+I file di BUSMASTER-NG non sono ancora firmati (un certificato di firma del codice costa, e questo progetto gratuito
+non ce l'ha), quindi Windows non sa chi li ha creati:
+
+- **"Windows ha protetto il PC"** (SmartScreen) quando avvii l'installer o `BUSMASTER.exe`: fai clic su *Ulteriori
+  informazioni*, poi su *Esegui comunque*.
+- Alcuni browser dicono che il file "non viene scaricato spesso": scegli *Mantieni*.
+
+Scarica solo dalla [pagina delle Release](https://github.com/teoCLMR/busmaster-ng/releases/latest). Per controllare
+che un file sia esattamente quello pubblicato, confronta il suo SHA-256 con il `sha256:...` mostrato accanto al file
+in quella pagina:
+
+```
+Get-FileHash .\BUSMASTER-NG_3.4.2_setup.exe
+```
+
+(in PowerShell; metti il nome del tuo file.)
+
 ## Installare con l'installer
 
 1. Avvia `BUSMASTER-NG_<versione>_setup.exe` e scegli *Installa per tutti gli utenti* (diritti di amministratore)
