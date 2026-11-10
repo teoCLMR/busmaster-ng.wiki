@@ -8,7 +8,9 @@ Puoi provare tutto senza hardware con il driver **Simulation**.
 ## 1. Scegli l'interfaccia
 
 *CAN → Hardware Configuration → Driver Selection*, poi scegli la tua interfaccia (o **Simulation**).
-In *Channel Configuration* imposta il baud rate di ogni canale.
+In *Channel Configuration* imposta il baud rate di ogni canale: sceglilo dalla lista (da 10 kbit/s a 1 Mbit/s) o
+scrivi un altro valore. BUSMASTER-NG ricorda l'ultimo baud rate usato con ogni interfaccia, anche se non salvi la
+configurazione, e te lo propone la volta dopo.
 
 ## 2. Carica il database (facoltativo, ma consigliato)
 

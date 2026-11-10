@@ -40,7 +40,7 @@ che un file sia esattamente quello pubblicato, confronta il suo SHA-256 con il `
 in quella pagina:
 
 ```
-Get-FileHash .\BUSMASTER-NG_3.4.2_setup.exe
+Get-FileHash .\BUSMASTER-NG_3.5.0_setup.exe
 ```
 
 (in PowerShell; metti il nome del tuo file.)

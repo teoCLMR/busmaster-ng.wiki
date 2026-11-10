@@ -20,7 +20,7 @@ BUSMASTER-NG looks and works like BUSMASTER 3.2.2: same ribbon, same windows, sa
 - The CAN database editor keeps factors and offsets exactly and accepts a physical range with decimals.
 - Node simulation works with a current MinGW ([Node simulation](Node-simulation)).
 - Open and Save dialogs remember the last folder of each kind of file.
-- New name, splash screen and icon; *Help → About* shows the version (3.4.2).
+- New name, splash screen and icon; *Help → About* shows the version (3.5.0).
 - Windows XP is no longer supported.
 
 ## Use both versions

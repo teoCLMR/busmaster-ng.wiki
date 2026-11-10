@@ -39,7 +39,7 @@ Download only from the [Releases page](https://github.com/teoCLMR/busmaster-ng/r
 is exactly the published one, compare its SHA-256 with the `sha256:...` shown next to the file on that page:
 
 ```
-Get-FileHash .\BUSMASTER-NG_3.4.2_setup.exe
+Get-FileHash .\BUSMASTER-NG_3.5.0_setup.exe
 ```
 
 (PowerShell; replace the name with your file.)
