@@ -24,6 +24,15 @@ scegli di nuovo l'interfaccia in *CAN → Driver Selection*.
 
 Se non parte nemmeno il driver *Simulation*, l'installazione è danneggiata: estrai di nuovo lo zip.
 
+## Un canale PEAK non si collega
+
+Con il driver *PEAK PCAN-Basic* il motivo è scritto nella finestra di trace:
+- *PCANBasic.dll was not found*: installa il driver PEAK-System (www.peak-system.com), che porta quel file;
+- il canale è usato da un altro programma: chiudilo, oppure metti il canale in *listen-only* sotto *Advanced* se
+  vuoi solo osservare il bus. Si può collegare anche un canale che PCAN-View ha aperto.
+
+Il vecchio driver *PEAK USB (Legacy)* richiede `CanApi2.dll`, che si trova nella cartella di BUSMASTER-NG.
+
 ## "The simulation engine BusEmulation.exe could not be started"
 
 Il driver *Simulation* usa `BusEmulation.exe`, nella cartella di BUSMASTER-NG. BUSMASTER-NG lo registra da solo per

@@ -79,11 +79,27 @@ BUSMASTER-NG can be used next to an installed BUSMASTER 3.2.2: they do not share
 ## Supported interfaces
 
 In *CAN → Driver Selection* you find: Simulation, ETAS BOA, ETAS ES581.3, ES581.4, ES582.1, ETAS ISOLAR-EVE,
-i-VIEW, IntrepidCS neoVI, IXXAT VCI, Kvaser CAN, MHS Tiny-CAN, NSI CAN-API, PEAK PCAN-Basic (new in 3.7.5, uses the PCANBasic.dll of the PEAK driver) and PEAK USB (Legacy), Vector XL and VScom CAN-API.
+i-VIEW, IntrepidCS neoVI, IXXAT VCI, Kvaser CAN, MHS Tiny-CAN, NSI CAN-API, PEAK PCAN-Basic, PEAK USB (Legacy), Vector XL and VScom CAN-API.
 LIN: ETAS BOA, ISOLAR-EVE, Kvaser, PEAK and Vector XL.
 
 Each one needs the driver of its vendor installed on the PC. If a driver cannot be loaded, BUSMASTER-NG says which
 file is missing and why, and switches to the *Simulation* driver (see [Troubleshooting](Troubleshooting)).
+
+## PEAK interfaces
+
+Since 3.7.5 there are two PEAK drivers in *CAN → Driver Selection*:
+
+- **PEAK PCAN-Basic** (new, open source): for the PEAK-System interfaces (USB, PCI, PC Card, LAN). It needs the
+  **PEAK device driver** installed on the PC, which brings `PCANBasic.dll`: BUSMASTER-NG does not contain it. Every PEAK
+  channel of the PC is listed in the hardware selection with its firmware, and you choose the speed from the list
+  (the PEAK special speeds 33.3, 47.6, 83.3 and 95.2 kbit/s are there too). Under *Advanced* a channel can be set to
+  **listen-only**: it only receives, without acknowledge or error frames, so you can watch a bus without disturbing
+  it. A channel that is open in PCAN-View can be connected as well. Received messages carry the time stamp of the
+  interface.
+- **PEAK USB (Legacy)**: the old driver of the original BUSMASTER, unchanged. A configuration saved with *PEAK USB*
+  still opens with it.
+
+The decoding of the error frames of the new driver (type of error and counters) is not tested yet.
 
 ## Windows 7
 
