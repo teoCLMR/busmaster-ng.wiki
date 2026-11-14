@@ -54,7 +54,11 @@ Get-FileHash .\BUSMASTER-NG_3.5.0_setup.exe
 3. Avvia BUSMASTER-NG dal menu Start, dove trovi anche *Format Converter* e il read-me. L'icona sul desktop è
    facoltativa.
 
-Per aggiornare avvia l'installer della nuova versione: sostituisce la vecchia nella stessa cartella.
+Per aggiornare scegli *Help → Check for Updates*: se c'è una versione più recente, *Install now* scarica l'installer
+(controllato con lo SHA-256 che GitHub indica per quel file), chiude BUSMASTER-NG, installa l'aggiornamento e lo riavvia.
+*Help → Check at Startup* (spento se non lo attivi) fa il controllo a ogni avvio e avvisa solo quando c'è una versione
+nuova. Windows chiede il permesso di amministratore se è installato per tutti gli utenti. Puoi anche avviare a mano
+l'installer della nuova versione: sostituisce la vecchia nella stessa cartella.
 Per disinstallare usa *Impostazioni → App* (o *Pannello di controllo → Programmi*) oppure *Disinstalla BUSMASTER-NG*
 nel menu Start.
 
@@ -64,8 +68,8 @@ nel menu Start.
 2. Estrailo in una cartella in cui puoi scrivere, per esempio `C:\Tools\BUSMASTER-NG`.
 3. Avvia `BUSMASTER.exe`. Puoi aggiungerlo alla barra delle applicazioni o creare un collegamento.
 
-Per aggiornare estrai la nuova versione in una nuova cartella (o sopra la vecchia). Per disinstallare cancella la
-cartella.
+Per aggiornare estrai la nuova versione in una nuova cartella (o sopra la vecchia); per una copia portable
+*Check for Updates* apre soltanto la pagina della release. Per disinstallare cancella la cartella.
 
 ## Dopo un aggiornamento
 

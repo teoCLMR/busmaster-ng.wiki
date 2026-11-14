@@ -31,6 +31,11 @@ La **Message Window** (*CAN → Measurement Windows → Message Window*) elenca 
 - *Interpret* mostra i segnali di ogni messaggio (serve un database).
 - *Overwrite* tiene una riga per ogni id invece di una lista che cresce.
 - *Time Mode* passa tra ora di sistema, tempo assoluto e relativo.
+- *Frequency (Hz)* (CAN) mostra ogni quanto arriva ogni messaggio, dal tempo tra gli ultimi messaggi ("-" per il
+  primo). In *Overwrite* un messaggio che non arriva per tre volte il suo periodo (almeno 100 ms) diventa grigio e
+  mostra "-" finché non riprende.
+- Clicca l'intestazione di una colonna per ordinare la lista (CAN: ID, Message, Channel, Time, Tx/Rx, Msg Type, DLC,
+  Frequency); clicca di nuovo per invertire. In *Overwrite* l'ordinamento resta anche con il bus collegato.
 - *View → Hex\Dec* passa tra esadecimale e decimale.
 
 Altre finestre nello stesso gruppo: *Signal Watch* (i segnali scelti con i loro valori), *Signal Graph* (grafici) e

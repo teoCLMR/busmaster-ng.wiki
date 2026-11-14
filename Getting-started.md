@@ -31,6 +31,11 @@ The **Message Window** (*CAN → Measurement Windows → Message Window*) lists 
 - *Interpret* shows the signals of each message (needs a database).
 - *Overwrite* keeps one row per message id instead of a growing list.
 - *Time Mode* switches between system, absolute and relative time.
+- *Frequency (Hz)* (CAN) shows how often each message arrives, from the time between the last messages ("-" for the
+  first one). In *Overwrite* mode a message that does not arrive for three times its period (at least 100 ms) turns
+  grey and shows "-" until it comes again.
+- Click a column header to sort the list (CAN: ID, Message, Channel, Time, Tx/Rx, Msg Type, DLC, Frequency); click
+  again to reverse. In *Overwrite* mode the sorting stays while the bus is connected.
 - *View → Hex\Dec* switches between hexadecimal and decimal.
 
 Other windows in the same group: *Signal Watch* (chosen signals with their values), *Signal Graph* (plots) and
