@@ -45,7 +45,10 @@ Apri *CAN → Simulation Windows → **Transmit Window***.
 2. Sotto imposta i byte dati o, meglio, i **valori fisici** dei segnali (i valori negativi sono ammessi quando il
    segnale può essere negativo).
 3. *Send Message* lo invia una volta; con un tempo di ripetizione e la casella spuntata viene inviato ciclicamente
-   mentre sei collegato.
+   mentre sei collegato. La ripetizione si può scrivere come tempo (*Repetition (ms)*) o come frequenza
+   (*Frequency (Hz)*): l'altra viene calcolata. Il tempo di ripetizione minimo è **1 ms (1000 Hz)** su Windows 10
+   (1803 o successivo) e Windows 11 e **2 ms (500 Hz)** su Windows 7, che non ha un timer abbastanza fine: un valore
+   più piccolo viene portato al minimo.
 
 La finestra si può allargare: le liste crescono con lei.
 

@@ -45,7 +45,10 @@ Open *CAN → Simulation Windows → **Transmit Window***.
 2. Below, set the data bytes or, better, the **physical values** of the signals (negative values are allowed when
    the signal can be negative).
 3. *Send Message* sends it once; with a repetition time and the check box ticked it is sent cyclically while
-   connected.
+   connected. The repetition can be typed as time (*Repetition (ms)*) or as frequency (*Frequency (Hz)*): the
+   other one is calculated. The shortest repetition time is **1 ms (1000 Hz)** on Windows 10 (1803 or later) and
+   Windows 11 and **2 ms (500 Hz)** on Windows 7, which has no timer fine enough: a shorter value is raised to the
+   minimum.
 
 The window can be enlarged: the lists grow with it.
 
