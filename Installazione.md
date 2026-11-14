@@ -81,7 +81,7 @@ BUSMASTER-NG si può usare accanto a un BUSMASTER 3.2.2 installato: non condivid
 ## Interfacce supportate
 
 In *CAN → Driver Selection* trovi: Simulation, ETAS BOA, ETAS ES581.3, ES581.4, ES582.1, ETAS ISOLAR-EVE, i-VIEW,
-IntrepidCS neoVI, IXXAT VCI, Kvaser CAN, MHS Tiny-CAN, NSI CAN-API, PEAK USB, Vector XL e VScom CAN-API.
+IntrepidCS neoVI, IXXAT VCI, Kvaser CAN, MHS Tiny-CAN, NSI CAN-API, PEAK PCAN-Basic (nuovo nella 3.7.5, usa la PCANBasic.dll del driver PEAK) e PEAK USB (Legacy), Vector XL e VScom CAN-API.
 LIN: ETAS BOA, ISOLAR-EVE, Kvaser, PEAK e Vector XL.
 
 Ognuna richiede il driver del produttore installato sul PC. Se un driver non si carica, BUSMASTER-NG dice quale file
