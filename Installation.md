@@ -82,7 +82,8 @@ In *CAN → Driver Selection* you find: Simulation, ETAS BOA, ETAS ES581.3, ES58
 i-VIEW, IntrepidCS neoVI, IXXAT VCI, Kvaser CAN, MHS Tiny-CAN, NSI CAN-API, PEAK PCAN-Basic, PEAK USB (Legacy), Vector XL and VScom CAN-API.
 LIN: ETAS BOA, ISOLAR-EVE, Kvaser, PEAK and Vector XL.
 
-Each one needs the driver of its vendor installed on the PC. If a driver cannot be loaded, BUSMASTER-NG says which
+Each one needs the driver of its vendor installed on the PC. **IXXAT VCI** works with the VCI V4 driver of IXXAT / HMS
+since 3.7.6 (3.7.5 and earlier refused it and said that the driver could not be started). If a driver cannot be loaded, BUSMASTER-NG says which
 file is missing and why, and switches to the *Simulation* driver (see [Troubleshooting](Troubleshooting)).
 
 ## PEAK interfaces

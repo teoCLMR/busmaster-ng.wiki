@@ -36,4 +36,4 @@ le note tecniche in [docs/](https://github.com/teoCLMR/busmaster-ng/tree/master/
 Apri una [issue](https://github.com/teoCLMR/busmaster-ng/issues), anche in italiano. Indica la versione
 (*Help → About*), la versione di Windows con la scala dello schermo e l'interfaccia che usi.
 
-*Questo wiki descrive BUSMASTER-NG 3.7.5. I nomi di menu e comandi sono quelli del programma, in inglese.*
+*Questo wiki descrive BUSMASTER-NG 3.7.6. I nomi di menu e comandi sono quelli del programma, in inglese.*

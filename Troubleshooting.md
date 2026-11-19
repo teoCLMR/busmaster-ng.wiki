@@ -17,7 +17,8 @@ BUSMASTER-NG tells you which driver file and why, for example:
 - *Windows cannot load it (error ...)*: usually the driver of the interface vendor is not installed, or it is a
   different version;
 - *the file loads, but the driver could not be started*: the vendor driver is missing, or the interface is not
-  connected.
+  connected. With **IXXAT VCI** and the VCI V4 driver this was also the message up to 3.7.5, which refused version 4
+  of the driver: update to 3.7.6 or later.
 
 Then BUSMASTER-NG switches to the *Simulation* driver, so you can keep working. Install the vendor driver and choose
 the interface again in *CAN → Driver Selection*.
